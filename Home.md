@@ -20,3 +20,7 @@ The Player will be one hit so if touched by the projectile then game over.
  - A Function to make a scoreboard.
  - To make the game end causing the final score to appear.
 
+**## Updates**
+- 11/8 Game Started with background and character on the screen.
+- 14/8 Characters can now move left and right and starting position has been moved to the bottom and middle.
+
