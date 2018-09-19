@@ -21,6 +21,8 @@ The Player will be one hit so if touched by the projectile then game over.
  - To make the game end causing the final score to appear.
 
 **## Updates**
-- 11/8 Game Started with background and character on the screen.
-- 14/8 Characters can now move left and right and starting position has been moved to the bottom and middle.
+- 11/9 Game Started with background and character on the screen.
+- 14/9 Characters can now move left and right and starting position has been moved to the bottom and middle.
+- 19/9 Character spawn on the other side of the screen.
+- 20/9 Projectiles spawn at the top and move down the screen, when touching the bottom. 
 
